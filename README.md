@@ -82,6 +82,6 @@ This project adopts the OGC **GeoPackage (`.gpkg`)** standard over the legacy ES
 
 ## 8. Project Schedule & Milestones
 - [x] **8 December:** Active GitHub repository, UN SDG investigation, problem definition, legal/ethical analysis, requirements, and GeoPackage evaluation.
-- [ ] **15 December:** Entity-Relationship (ER) diagram (5+ entities) and 3 UML diagrams (Use-Case, Class, Sequence).
+- [x] **15 December:** Entity-Relationship (ER) diagram (6 entities) and 3 UML diagrams (Class, Sequence, State-Machine) — [View Diagrams](diagrams/README.md).
 - [ ] **22 December:** GeoPackage-to-PostGIS database realization, 200+ synthetic records, and 5+ spatial SQL queries.
 - [ ] **27 December:** Final engineering report (max 10 pages) submitted via HADI.
